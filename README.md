@@ -92,7 +92,7 @@ Interested in Data Analytics, Business Intelligence, Microsoft Excel, Power BI, 
 
 ### Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/aryan-gupta-261a33392/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/aryangupta-data)
 - 💻 [GitHub](https://github.com/aryan1821)
 - 📸 [Instagram](https://www.instagram.com/______aryan07______/)
 
